@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Тварини та їжа (демо)",
+    "cards": [
+      {
+        "front": "Hund",
+        "back": "Собака",
+        "image": "images/Hund.jpg"
+      },
+      {
+        "front": "Katze",
+        "back": "Кішка",
+        "image": "images/Katze.jpg"
+      },
+      {
+        "front": "Apfel",
+        "back": "Яблуко",
+        "image": "images/Apfel.jpg"
+      },
+      {
+        "front": "Brot",
+        "back": "Хліб",
+        "image": "images/Brot.jpg"
+      },
+      {
+        "front": "Rot",
+        "back": "Червоний",
+        "image": "images/Rot.svg"
+      }
+    ]
+  }
+]
